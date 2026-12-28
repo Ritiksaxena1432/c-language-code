@@ -40,4 +40,4 @@ All programs are organized into topic-wise folders for easy navigation:
 
 ## 👨‍💻 Author
 
-* **Ritik Saxena** – [@ritik-saxena-dev](https://github.com)
+* **Ritik Saxena** – [@Ritiksaxena1432](https://github.com)
