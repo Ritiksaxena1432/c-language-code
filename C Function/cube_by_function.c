@@ -10,6 +10,6 @@ int main() {
     printf("Enter the number=");
     scanf("%d", &b);
     cube(b);
-}
+
     return 0;
 }
