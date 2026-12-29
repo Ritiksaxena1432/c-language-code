@@ -4,7 +4,7 @@ int square(int a)
 {
     printf("The square of a is = %d\n", a * a);
 }
-int cube(int);
+// int cube(int);
 int cube(int a){
     printf("The cube of a is=%d\n",a*a*a);
 }
@@ -21,5 +21,5 @@ int main()
     int b;
     printf("Enter the number=");
     scanf("%d", &b);
-    square(b);
+    cube(b);
 }
