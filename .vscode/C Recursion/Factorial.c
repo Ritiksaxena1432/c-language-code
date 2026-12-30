@@ -11,6 +11,7 @@ int factorial(int a){
 }
 
 int main() {
-    
+    int a;
+    int result=factorial(a);
     return 0;
 }
