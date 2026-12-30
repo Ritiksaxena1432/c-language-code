@@ -5,7 +5,7 @@ int power(int a,int b){
         return 1;
     }
     else{
-        return a*b+power(a-1,b);
+        return a*power(a,b-1);
     }
 }
 
