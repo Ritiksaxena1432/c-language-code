@@ -4,10 +4,11 @@ int Armstrong(int a)
 {
     int flag = a;
     int temp = 0;
+    int rem = 0;
     while (a > 0)
     {
-        a = a % 10;
-        temp = (temp) + (a * a * a);
+        rem = a % 10;
+        temp = (temp) + (rem * rem * rem);
         a = a / 10;
     }
     if (flag == temp)
