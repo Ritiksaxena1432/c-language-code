@@ -11,7 +11,8 @@ int factorial(int a){
 }
 
 int main() {
-    int a;
+    int a=6;
     int result=factorial(a);
+    printf("The Factorial %d is=%d",a,result);
     return 0;
 }
