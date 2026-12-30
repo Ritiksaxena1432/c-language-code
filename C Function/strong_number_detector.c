@@ -2,8 +2,8 @@
 
 int Armstrong(int a)
 {
-    int temp = 0;
     int flag = a;
+    int temp = 0;
     while (a > 0)
     {
         a = a % 10;
