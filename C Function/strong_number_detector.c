@@ -3,9 +3,11 @@
 int Armstrong(int a){
     int temp=0;
     int flag=a;
-    for(int i=a;i>1;i--)
+    while(a>0)
     {
-        
+        a=a%10;
+        temp=(a)+(a*a*a);
+        a=a/10;
     }
 } 
 
