@@ -6,7 +6,7 @@ int Armstrong(int a){
     while(a>0)
     {
         a=a%10;
-        temp=(a)+(a*a*a);
+        temp=(temp)+(a*a*a);
         a=a/10;
     }
 } 
