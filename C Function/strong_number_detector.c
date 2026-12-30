@@ -1,17 +1,32 @@
 #include <stdio.h>
 
-int Armstrong(int a){
-    int temp=0;
-    int flag=a;
-    while(a>0)
+int Armstrong(int a)
+{
+    int temp = 0;
+    int flag = a;
+    while (a > 0)
     {
-        a=a%10;
-        temp=(temp)+(a*a*a);
-        a=a/10;
+        a = a % 10;
+        temp = (temp) + (a * a * a);
+        a = a / 10;
     }
-} 
+    if (flag == temp)
+    {
+        printf("This is a Armstrong Number.");
+    }
+    else
+    {
+        printf("This is not Armstrong Number.");
+    }
+}
 
-int main() {
-    
+int main()
+{
+
+    Armstrong(153); // Directly.
+
+    int c = 153;
+    Armstrong(c); // With Variable.
+
     return 0;
 }
