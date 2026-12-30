@@ -12,11 +12,11 @@ int Armstrong(int a)
     }
     if (flag == temp)
     {
-        printf("This is a Armstrong Number.");
+        printf("This is a Armstrong Number\n.");
     }
     else
     {
-        printf("This is not Armstrong Number.");
+        printf("\nThis is not Armstrong Number.");
     }
 }
 
